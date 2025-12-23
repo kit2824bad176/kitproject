@@ -1,0 +1,156 @@
+*{
+    margin:0;
+    padding: 0;
+    overflow-x: hidden;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 70px;
+    box-shadow: 0px 10px 20px black;
+    box-shadow: black;
+    padding: 0px 20px;
+    font-weight: 200;
+    font-size: 25px;
+   background:lightblue;
+   color: black;
+
+}
+section{
+    height: 90vh;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;;
+    font-size: 60px;
+    /* background:lightgrey; */
+    font-weight: 200;
+
+
+}
+#root{
+    width: 100%;
+}
+.part1{
+  width:50%;
+  height:100%;
+
+}
+.part2{
+  width:50%;
+  height:100%;
+}
+.part1>h3{
+  color :purple;
+  font-size: 70px;
+  font-weight: 600;
+  display: flex;
+  justify-content: center;align-items: center;
+  padding: 100px ;
+}
+.part1>p{
+  color:black;
+  font-size: 40px;
+  font-weight: 200;
+  display: flex;
+  justify-content: center;align-items: center;
+  padding: 0 50px;
+
+}
+.part2>img{
+ 
+  height:70%;
+  padding: 100px;
+}
+.ca-1>h3{
+  color :purple;
+  font-size: 60px;
+  font-weight: 600;
+  display: flex;
+  justify-content: center;align-items: center;
+  padding: 100px ;
+}
+.ca-1>p{
+  color:black;
+  font-size: 40px;
+  font-weight: 200;
+  display: flex;
+  justify-content: center;align-items: center;
+  padding: 0 50px;
+
+}
+
+.ca-1>button{
+  gap: 50px;
+  padding: 10px;
+  font-size: 20px;
+  display: flex;
+  justify-content: center;align-items: center;
+  margin-left: 40%;
+  border-radius: 10px;
+  background-color: black;
+  color: white;
+}
+.ca-1>button:hover{
+  background-color: indigo;
+}
+.ca-2>img{
+  
+    height:100%;
+    width: 100%;
+    padding: 40px;
+    display: flex;
+    justify-content: center;align-items: center;
+}
+.ab-1>h3{
+  color :purple;
+  font-size: 60px;
+  font-weight: 600;
+  display: flex;
+  justify-content: center;align-items: center;
+  padding: 100px ;
+}
+.ab-1>p{
+  color:black;
+  font-size:40px;
+  font-weight: 200;
+   display: flex;
+  justify-content: center;align-items: center;
+  padding: 0 50px;
+ 
+
+}
+.ab-2>img{
+ 
+  height:100%;
+  width: 100%;
+  padding: 40px;
+  display: flex;
+  justify-content: center;align-items: center;
+
+}
+.part1>button{
+  gap: 50px;
+  padding: 10px;
+  font-size: 20px;
+  display: flex;
+  justify-content: center;align-items: center;
+  margin-left: 40%;
+  border-radius: 10px;
+  background-color: rebeccapurple;
+  color: white;
+}
+.ab-1>button{
+  gap: 50px;
+  padding: 10px;
+  font-size: 20px;
+  display: flex;
+  justify-content: center;align-items: center;
+  margin-left: 40%;
+  border-radius: 10px;
+  background-color: rebeccapurple;
+  color: white;
+   gap: 50px;
+}
